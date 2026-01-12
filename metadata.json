@@ -1,0 +1,8 @@
+{
+  "name": "Más Orgánicos Express",
+  "description": "Desde 2018, conectando productores locales con tu mesa. Productos orgánicos y artesanales sin intermediarios.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
