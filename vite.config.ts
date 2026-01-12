@@ -5,8 +5,7 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   plugins: [react()],
   define: {
-    // Permite que process.env.API_KEY sea accesible en el cliente si se define en Vercel
-    'process.env': typeof process !== 'undefined' ? process.env : {}
+    'process.env.API_KEY': JSON.stringify(process.env.API_KEY)
   },
   build: {
     outDir: 'dist',
